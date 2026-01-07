@@ -1,0 +1,27 @@
+{
+  "name": "jackie-chan-day-planner",
+  "version": "1.0.0",
+  "description": "Jackie Chan Mini Floating Day Planner",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.jackiechan.dayplanner",
+    "productName": "Jackie Chan Day Planner",
+    "win": {
+      "target": "nsis",
+      "icon": "favicon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
